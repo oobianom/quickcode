@@ -54,7 +54,7 @@ pairDist <- function(data, scale = FALSE, roundit = NULL) {
     stop("The data should only include numeric values and NAs")
   }
 
-  if (roundit > 6) {
+  if (roundit > 6 | roundit < 0) {
     stop("The roundit argument cannot be a value larger than 6 or smaller than 0")
   }
 
